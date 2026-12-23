@@ -1,4 +1,4 @@
-# KapiReadAloud – kapibara czyta na głos
+# KapiReadAloud – kapibara Echo czyta na głos
 
 **Strona z próbą: https://app.cappysoft.pl/KapiReadAloud/**
 
@@ -26,7 +26,7 @@ Metody: `say(tekst, opcje)`, `read(element)`, `stop()`, `again()`, `next()`, `sc
 - Podświetla zdanie i słowo bez zmieniania treści strony.
 - Panel: stop, jeszcze raz, wolniej, szybciej. Prędkość i głos są wspólne z innymi aplikacjami Kapi pod tym samym adresem.
 - Słownik wymowy nauczyciela oraz gotowe słowniki `slowniki/biologia.js` i `slowniki/chemia.js`.
-- Gra „Popraw kapibarę”: kapibara źle czyta zapis, a dziecko podpowiada, jak się to mówi.
+- Gra „Popraw Echo”: kapibara źle czyta zapis, a dziecko podpowiada, jak się to mówi.
 
 ## Ograniczenia
 
