@@ -1,0 +1,47 @@
+# KapiReadAloud – kapibara czyta na głos
+
+**Strona z próbą: https://app.cappysoft.pl/KapiReadAloud/**
+
+Przycisk z uchem kapibary przy poleceniach w szkolnych aplikacjach. Po kliknięciu komputer czyta tekst na głos i podświetla słowa. Bez zależności, bez kont, działa offline, po polsku i po angielsku.
+
+## Jak dodać do swojej strony
+
+    <script src="kapireadaloud.js" defer></script>
+    <p data-kapi-read>Połącz atomy w cząsteczkę H₂O.</p>
+
+Dla gier na Canvas:
+
+    KapiReadAloud.say('Złap 5 pomarańczy!', { lang: 'pl' });
+    KapiReadAloud.stop();
+
+Opcje znacznika `script`: `data-auto` (uszy same przy akapitach), `data-kid` (kliknij, a przeczytam), `data-step` (zdanie po zdaniu), `data-panel="nie"`, `data-rate`, `data-lang`.
+
+Atrybuty elementów: `data-kapi-read` (także „przed” albo selektor miejsca na przycisk), `data-kapi-skip`, `data-kapi-say`, `lang`.
+
+Metody: `say(tekst, opcje)`, `read(element)`, `stop()`, `again()`, `next()`, `scan()`, `set({ rate, step, kid })`, `settings()`, `voices(język)`, `normalize(tekst, język)`, `lexicon.add/remove/list/use`. Zdarzenia na `document`: `kapireadaloud:start`, `:word`, `:sentence`, `:stop`.
+
+## Co potrafi
+
+- Czyta szkolne zapisy: H₂O („ha dwa o”), x² („iks do kwadratu”), 3/4 („trzy czwarte”), 60 km/h, 25°C, `<sub>` i `<sup>`.
+- Podświetla zdanie i słowo bez zmieniania treści strony.
+- Panel: stop, jeszcze raz, wolniej, szybciej. Prędkość i głos są wspólne z innymi aplikacjami Kapi pod tym samym adresem.
+- Słownik wymowy nauczyciela oraz gotowe słowniki `slowniki/biologia.js` i `slowniki/chemia.js`.
+- Gra „Popraw kapibarę”: kapibara źle czyta zapis, a dziecko podpowiada, jak się to mówi.
+
+## Ograniczenia
+
+- Czyta tylko głos zapisany w komputerze, więc brzmienie zależy od systemu. Gdy brakuje polskiego głosu, pojawia się wyjaśnienie.
+- Liczebniki po jednostkach czyta w mianowniku („w 2 godziny” zamiast „w dwóch godzinach”).
+- Podświetlanie słów działa, gdy głos podaje ich granice. W innym razie podświetla się całe zdanie.
+- Pomija kod programów (`code`, `pre`). Nie zastępuje czytnika ekranu.
+
+Tekst nie jest nigdzie wysyłany. W przeglądarce zostają ustawienia i słownik nauczyciela.
+
+## Testy
+
+    node tools/test.js
+    node tools/przegladarka.js
+
+Drugi wymaga Chrome. Najprostszy przykład: `przyklady/prosty.html`.
+
+Licencja MIT. © 2026 [CappySoft.pl](https://cappysoft.pl/)

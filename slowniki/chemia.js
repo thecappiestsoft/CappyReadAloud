@@ -1,0 +1,2 @@
+/* Dodatkowe zapisy z lekcji chemii: skróty i symbole. Wzory (H₂O, Ca(OH)₂, Na⁺) czyta sam kapireadaloud.js. */
+(function (g) { if (g.KapiReadAloud) g.KapiReadAloud.lexicon.use(Object.entries({ pH: 'pe ha', DNA: 'de en a', 'mol/dm³': 'moli na decymetr sześcienny', 'g/mol': 'gramów na mol', 'aq': 'roztwór wodny', '(aq)': 'w roztworze', '(s)': 'ciało stałe', '(c)': 'ciecz', '(g)': 'gaz', '↑': 'ulatnia się', '↓': 'osad', '⇌': 'reakcja odwracalna' }).map(([pattern, say]) => ({ pattern, say, lang: 'pl' }))); })(typeof window !== 'undefined' ? window : globalThis);
