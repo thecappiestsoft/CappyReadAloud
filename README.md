@@ -1,6 +1,6 @@
-# KapiReadAloud – kapibara Echo czyta na głos
+# CappyReadAloud – kapibara Echo czyta na głos
 
-**Strona z próbą: https://app.cappysoft.pl/KapiReadAloud/**
+**Strona z próbą: https://app.cappysoft.pl/CappyReadAloud/**
 
 Przycisk z uchem kapibary przy poleceniach w szkolnych aplikacjach. Po kliknięciu komputer czyta tekst na głos i podświetla słowa. Bez zależności, bez kont, działa offline, po polsku i po angielsku.
 
@@ -11,8 +11,8 @@ Przycisk z uchem kapibary przy poleceniach w szkolnych aplikacjach. Po kliknięc
 
 Dla gier na Canvas:
 
-    KapiReadAloud.say('Złap 5 pomarańczy!', { lang: 'pl' });
-    KapiReadAloud.stop();
+    CappyReadAloud.say('Złap 5 pomarańczy!', { lang: 'pl' });
+    CappyReadAloud.stop();
 
 Opcje znacznika `script`: `data-auto` (uszy same przy akapitach), `data-kid` (kliknij, a przeczytam), `data-step` (zdanie po zdaniu), `data-panel="nie"`, `data-rate`, `data-lang`.
 

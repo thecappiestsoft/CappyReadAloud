@@ -1,9 +1,9 @@
-/* KapiReadAloud 1.0.0 – „przeczytaj mi to”: przycisk z uchem kapibary przy poleceniach. MIT, © 2026 CappySoft.pl
+/* CappyReadAloud 1.0.0 – „przeczytaj mi to”: przycisk z uchem kapibary przy poleceniach. MIT, © 2026 CappySoft.pl
    <script src="kapireadaloud.js" defer></script>  i  <p data-kapi-read>Połącz atomy w cząsteczkę H₂O.</p>
    Czyta tylko głosem zapisanym w komputerze: tekst nie jest nigdzie wysyłany. */
 (function (g) {
   'use strict';
-  const R = g.KapiReadAloud = { version: '1.0.0' }, L = 'A-Za-zÀ-ž';
+  const R = g.CappyReadAloud = { version: '1.0.0' }, L = 'A-Za-zÀ-ž';
 
   /* ================= wymowa szkolnych zapisów ================= */
   const JED = ['zero', 'jeden', 'dwa', 'trzy', 'cztery', 'pięć', 'sześć', 'siedem', 'osiem', 'dziewięć', 'dziesięć', 'jedenaście', 'dwanaście', 'trzynaście', 'czternaście', 'piętnaście', 'szesnaście', 'siedemnaście', 'osiemnaście', 'dziewiętnaście'], DZ = ['', '', 'dwadzieścia', 'trzydzieści', 'czterdzieści', 'pięćdziesiąt', 'sześćdziesiąt', 'siedemdziesiąt', 'osiemdziesiąt', 'dziewięćdziesiąt'], ST = ['', 'sto', 'dwieście', 'trzysta', 'czterysta', 'pięćset', 'sześćset', 'siedemset', 'osiemset', 'dziewięćset'];
