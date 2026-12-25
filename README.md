@@ -1,5 +1,7 @@
 # CappyReadAloud – kapibara Echo czyta na głos
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyReadAloud na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappyreadaloud/)
+
 **Strona z próbą: https://app.cappysoft.pl/CappyReadAloud/**
 
 Przycisk z uchem kapibary przy poleceniach w szkolnych aplikacjach. Po kliknięciu komputer czyta tekst na głos i podświetla słowa. Bez zależności, bez kont, działa offline, po polsku i po angielsku.
